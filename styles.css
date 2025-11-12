@@ -1,0 +1,85 @@
+/* Creed Flash Card Styles */
+
+/* global styling */
+* { 
+  font-family: 'Cinzel', serif;
+  /* background-image: url(assets/Library.png);
+  background-size: cover;
+  background-repeat: no-repeat; */
+}
+
+h1 { font-weight: bold; text-align: center; }
+h2 { font-size: medium; }
+
+/* container */
+#card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem; /* space between cards */
+}
+
+/* card style */
+.card {
+  width: 280px; /* maintain width */
+  min-height: 400px; /* ensure text area doesn’t shrink */
+  background: #fcf5e5;
+  border: 2px solid #eec181;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  text-align: center;
+  padding: 10px;
+  color: black;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background-image: url('assets/parchment.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.3);
+}
+
+/* card image size */
+.creed-image {
+  width: 240px;
+  height: 240px;
+  object-fit: contain;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+/* card text size */
+.card-front { font-weight: bold; }
+.card-front, .card-back {
+  font-size: 1.1rem;
+  line-height: 1.4;
+  padding: 0 10px;
+}
+
+/* card front and back */
+/* show front, hide back */
+.card[data-side="front"] .card-front { display: block; }
+.card[data-side="front"] .card-back  { display: none;  }
+/* show back, hide front */
+.card[data-side="back"]  .card-front { display: none;  }
+.card[data-side="back"]  .card-back  { display: block; }
+
+/* media queries */
+/* mobile or small tablets */
+@media (max-width: 768px) {
+  #card-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .card { max-width: 90%; }
+}
+/* medium devices */
+@media (min-width: 769px) and (max-width: 1014px) {
+  #card-container {
+    flex-wrap: wrap;
+    justify-content: space-around;
+  }
+  .card { flex: 1 1 calc(45% - 1rem); }
+}
