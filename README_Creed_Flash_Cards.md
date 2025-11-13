@@ -1,7 +1,7 @@
 # 🎴 Creed Flash Cards
 
 This project is a **beginner-friendly web app** that uses **HTML, CSS, and JavaScript** to display interactive flash cards.  
-Each card represents one of the *Creeds* — color-coded philosophies from a fantasy world.  
+Each card represents one of the *Creeds* - color-coded philosophies from a fantasy world.  
 When you click or press a key, the cards **flip** to reveal their descriptions.
 
 ---
@@ -71,6 +71,6 @@ week4flashcards_creed/
 
 ## 🧙 Inspiration
 
-> “Beyond gold and throne, the Creeds were sought — etched in stone, veiled in splendor, and sealed by wisdom's cost…”
+> “Beyond gold and throne, the Creeds were sought - etched in stone, veiled in splendor, and sealed by wisdom's cost…”
 
 The design combines scripture-inspired symbolism, medieval fantasy aesthetics, and interactive web design practice.
